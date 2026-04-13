@@ -1,0 +1,33 @@
+{
+  "name": "mini-builder",
+  "version": "1.0.0",
+  "description": "a tool that generate mini projects and starter files",
+  "main": "index.js",
+
+  "bin": {
+    "mini-builder": "./index.js"
+  },
+  
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anvesha007/mini-builder.git"
+  },
+  "keywords": [
+    "project-generator",
+    "automation"
+  ],
+  "author": "anvesha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anvesha007/mini-builder/issues"
+  },
+  "homepage": "https://github.com/anvesha007/mini-builder#readme",
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "openai": "^6.33.0",
+    "readline-sync": "^1.4.10"
+  }
+}
